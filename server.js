@@ -13,6 +13,7 @@ app.use((req, res) => {
   res.end('Hello, World!\n');
 });
 
-app.listen(port, hostname, () => {
+app.listen(port, hostname, (err) => {
+  if (err) throw err;
   console.log(`Server running at http://${hostname}:${port}/`);
 });
